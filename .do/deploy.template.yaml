@@ -1,0 +1,9 @@
+spec:
+  name: team-communication-check
+  static_sites:
+    - name: web
+      git:
+        repo_clone_url: https://github.com/prishompro/team-communication-check.git
+        branch: main
+      source_dir: /public
+      index_document: index.html
